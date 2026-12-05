@@ -1,0 +1,91 @@
+/* Estilos básicos de FinanceTrack */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    margin: 0;
+}
+
+header {
+    background-color: #292b45;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 20px;
+    flex: 1;
+    border-radius: 6px;
+}
+
+.tarjeta p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.movimiento {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.movimiento span {
+    float: right;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .tarjetas {
+        flex-direction: column;
+    }
+
+    main {
+        margin: 15px auto;
+    }
+}
+
+#boton-movimientos {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#boton-movimientos:hover {
+    background-color: #1d4ed8;
+}
